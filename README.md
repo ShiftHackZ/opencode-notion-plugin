@@ -5,7 +5,15 @@ connection has its own alias, tool namespace, and OAuth sign-in through
 [Notion’s official hosted MCP server](https://developers.notion.com/guides/mcp/get-started-with-mcp)
 at `https://mcp.notion.com/mcp`.
 
-## Install locally
+## Quick install
+
+For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-notion-plugin):
+
+```sh
+opencode plugin add @morozinc/opencode-notion-plugin
+```
+
+## Build from source
 
 Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
 built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
@@ -55,7 +63,6 @@ plan and workspace permissions.
 
 [MIT License](LICENSE). Developed by [Moroz Inc.](https://moroz.cc).
 
-Based on the [eLLMsha Notion plugin](https://github.com/ShiftHackZ/ellmsha/tree/main/plugins/notion).
 Logo from [Simple Icons](https://simpleicons.org/).
 
 This project is not affiliated with OpenCode or Anomaly.
