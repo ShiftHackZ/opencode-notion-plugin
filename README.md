@@ -7,16 +7,18 @@ at `https://mcp.notion.com/mcp`.
 
 ## Quick install
 
-For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-notion-plugin):
+For OpenCode Desktop 2.6.4, install the Rune version from [npm](https://www.npmjs.com/package/@morozinc/opencode-notion-plugin):
 
 ```sh
-opencode plugin add @morozinc/opencode-notion-plugin
+opencode plugin add @morozinc/opencode-notion-plugin@0.2.0
 ```
+
+Enable **Notion** when prompted. It uses `server-write` for account RPCs and
+OpenCode’s built-in sign-in and credential management.
 
 ## Build from source
 
-Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
-built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
+Desktop loads the Rune source in `gui/` directly.
 
 ```sh
 cd opencode-notion-plugin
@@ -39,9 +41,10 @@ Keep your existing plugin entries.
 
 1. Select OpenCode Desktop’s own server. Open **Settings > Notion** or choose
    **Notion** from the command palette.
-2. Add an alias such as `personal`. Choose **Sign in** from the connection’s
-   menu and select the intended user and workspace in Notion. Switch accounts
-   or use a separate browser profile if needed.
+2. Enter an alias such as `personal` and select **Add account**. Choose
+   **Manage > Sign in** and select the intended user and workspace in Notion.
+   If the callback page fails to load, paste its full URL into the sign-in
+   dialog and select **Complete sign-in**.
 3. Use the alias in chat: “Using Notion personal, find my reading list.”
 
 ![Notion settings with the form for adding an account alias](docs/screenshots/add-account.png)
